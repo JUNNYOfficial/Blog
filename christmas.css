@@ -1,5 +1,5 @@
 /* Follow the blog's existing system and manual light/dark modes. */
-html body, html body[data-theme] {
+html body, html body[data-page], html body[data-theme] {
   --pine: light-dark(#164c3e, #b9dfcb);
   --berry: light-dark(#992b3d, #f6a6ac);
   --panel: light-dark(#e6efea, #19352e);
