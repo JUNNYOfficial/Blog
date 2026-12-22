@@ -10,6 +10,7 @@
 - 语言：中文（zh-CN），部分文章为英文
 - 联系：zhangqi@nomingbai.online
 - GitHub：https://github.com/JUNNYOfficial
+- Hugging Face：https://huggingface.co/AperLumen
 - 小红书：https://www.xiaohongshu.com/user/profile/6960bfdf0000000032024101
 
 ## 核心页面
@@ -19,7 +20,7 @@
 - [全部文章](https://junnyzhang.online/articles.html): 19 篇文章与论文笔记的完整索引
 - [关于](https://junnyzhang.online/about.html): 作者身份、经历、项目经历与技能方向
 - [合作](https://junnyzhang.online/cooperate.html): 合作前提、项目方向与合作方式
-- [联系](https://junnyzhang.online/contact.html): 邮件、GitHub、小红书与微信公众号
+- [联系](https://junnyzhang.online/contact.html): 邮件、GitHub、Hugging Face、小红书与微信公众号
 
 ## 研究项目
 
