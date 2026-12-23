@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://junnyzhang.online/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://junnyzhang.online/research.html</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://junnyzhang.online/articles.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://junnyzhang.online/about.html</loc>
@@ -107,5 +107,9 @@
   <url>
     <loc>https://junnyzhang.online/papers/paper-014.html</loc>
     <lastmod>2026-04-24</lastmod>
+  </url>
+  <url>
+    <loc>https://junnyzhang.online/papers/paper-015.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

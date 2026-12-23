@@ -17,7 +17,7 @@
 
 - [首页](https://junnyzhang.online/): 站点入口，介绍作者身份、研究方向与精选项目
 - [研究](https://junnyzhang.online/research.html): 两个独立研究项目的完整介绍
-- [全部文章](https://junnyzhang.online/articles.html): 19 篇文章与论文笔记的完整索引
+- [全部文章](https://junnyzhang.online/articles.html): 20 篇文章与论文笔记的完整索引
 - [关于](https://junnyzhang.online/about.html): 作者身份、经历、项目经历与技能方向
 - [合作](https://junnyzhang.online/cooperate.html): 合作前提、项目方向与合作方式
 - [联系](https://junnyzhang.online/contact.html): 邮件、GitHub、Hugging Face、小红书与微信公众号
@@ -35,7 +35,7 @@
 - [恰到好处的8月总结（积累极多合作经验之后的）](https://junnyzhang.online/posts/post-4.html)（2026-08-27，日常）：八月末尾，聊聊和国内商务打交道反复上演的同一部剧：姿态、翻脸、踩坑、立人设。不是吐槽，是记录。
 - [The Paradox of “Digital Immortality”: Identity, Grief, and the AI Afterlife](https://junnyzhang.online/posts/post-5.html)（2026-09-05，思考）：从深圳一场社区辩论出发，讨论数字永生如何重新提出身份、哀悼与人工智能来世的问题。
 
-## 论文笔记（14 篇）
+## 论文笔记（15 篇）
 
 - [小脑编码时间统计先验知识](https://junnyzhang.online/papers/paper-001.html): Nature Neuroscience 论文笔记 —— Neural circuits encode prior knowledge of temporal statistics（DOI: 10.1038/s41593-026-02255-7）
 - [人脑神经肽系统全脑图谱](https://junnyzhang.online/papers/paper-002.html): Nature Neuroscience 论文笔记 —— Organization of neuropeptide systems in the human brain（DOI: 10.1038/s41593-026-02236-w）
@@ -51,6 +51,8 @@
 - [线粒体动态与神经发育障碍](https://junnyzhang.online/papers/paper-012.html): Nature Reviews Neuroscience 论文笔记 —— Mitochondrial dynamics in neurodevelopment and neurodevelopmental disorders
 - [气候变化中的神经适应](https://junnyzhang.online/papers/paper-013.html): Nature Reviews Neuroscience 论文笔记 —— Neural adaptation to climate change: mechanisms, limits and opportunities
 - [百万级人群研究：重复扩增与脑萎缩](https://junnyzhang.online/papers/paper-014.html): Nature 论文笔记 —— Population-scale repeat expansions elucidate disease risk and brain atrophy（DOI: 10.1038/s41586-026-10345-6）
+
+- [MiniMax MSA2 ｜长上下文注意力与硬件协同设计](https://junnyzhang.online/papers/paper-015.html): arXiv:2612.07395，31 章详细拆解 MiniMax Sparse Attention 2（MSA2）：从共享 KV、无指数索引、Softmax Pool、两层前瞻预取到 MagiSparse 超长训练，涵盖数学推导、GPU 内核、实验消融、局限与复现路线。
 
 ## 机器可读入口
 
