@@ -570,7 +570,7 @@ window.POSTS_DATA = [
     "id": "f15",
     "title": "MiniMax MSA2 ｜长上下文注意力与硬件协同设计",
     "summary": "31 章详细拆解 MiniMax Sparse Attention 2（MSA2）：从共享 KV、无指数索引、Softmax Pool、两层前瞻预取到 MagiSparse 超长训练，涵盖数学推导、GPU 内核、实验消融、局限与复现路线。",
-    "tag": "论文",
+    "tag": "研究笔记",
     "source": "人工智能与大模型系统（arXiv）",
     "date": "2026年12月23日",
     "reading": "126 分钟阅读",

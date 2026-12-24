@@ -13,7 +13,7 @@
       <link>https://junnyzhang.online/papers/paper-015.html</link>
       <guid isPermaLink="true">https://junnyzhang.online/papers/paper-015.html</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <category>论文</category>
+      <category>研究笔记</category>
       <description><![CDATA[31 章详细拆解 MiniMax Sparse Attention 2（MSA2）：从共享 KV、无指数索引、Softmax Pool、两层前瞻预取到 MagiSparse 超长训练，涵盖数学推导、GPU 内核、实验消融、局限与复现路线。]]></description>
     </item>
     <item>
